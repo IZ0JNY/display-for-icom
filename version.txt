@@ -1,5 +1,6 @@
-0.9.4
-Setup-Display-for-IC-705-905-9700-0.9.4.exe
+0.9.5
+Setup-Display-for-IC-705-905-9700-0.9.5.exe
+Premendo OK nel MENU (per esempio dopo CONNETTI del cluster) la radio non si scollega più, se non hai cambiato il collegamento.
 AGC OFF: il tasto AGC fa FAST, MID, SLOW, OFF.
 Potenza a passi di 0,5 W fino a 5 W.
 SPLIT come sulla radio (riquadro arancione) e frequenza di TX che non si sovrappone più ad AGC.
