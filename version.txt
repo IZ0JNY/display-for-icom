@@ -1,5 +1,6 @@
-0.9.5
-Setup-Display-for-IC-705-905-9700-0.9.5.exe
+0.9.6
+Setup-Display-for-IC-705-905-9700-0.9.6.exe
+Transverter (XVTR): dal programma la potenza si regola al massimo fino a 5 W, e all'accensione dell'XVTR viene portata a 5 W. Per avere di più va alzata dalla radio.
 Premendo OK nel MENU (per esempio dopo CONNETTI del cluster) la radio non si scollega più, se non hai cambiato il collegamento.
 AGC OFF: il tasto AGC fa FAST, MID, SLOW, OFF.
 Potenza a passi di 0,5 W fino a 5 W.
