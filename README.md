@@ -1,20 +1,20 @@
 # Display for ICOM
 
-Panel for ICOM IC-705, IC-905 and IC-9700 on the PC (Windows 10/11), by Ivan IZ0JNY.
+Pannello sul PC (Windows 10/11) per ICOM IC-705, IC-905 e IC-9700, di Ivan IZ0JNY.
 
-Test version 0.9.
+Versione di prova 0.9. Per ora il programma è solo in italiano.
 
-- **Download the setup:** [Setup-Display-for-ICOM-0.9.exe](https://github.com/IZ0JNY/display-for-icom/raw/main/Setup-Display-for-ICOM-0.9.exe)
-- **Manuale (italiano):** [Manuale-Display-for-ICOM.pdf](https://github.com/IZ0JNY/display-for-icom/raw/main/Manuale-Display-for-ICOM.pdf)
+- **Scarica il setup:** [Setup-Display-for-ICOM-0.9.exe](https://github.com/IZ0JNY/display-for-icom/raw/main/Setup-Display-for-ICOM-0.9.exe)
+- **Manuale:** [Manuale-Display-for-ICOM.pdf](https://github.com/IZ0JNY/display-for-icom/raw/main/Manuale-Display-for-ICOM.pdf)
 
-The setup installs in your user programs folder (no administrator rights needed) and creates the "Display for ICOM" icon on the desktop and in the Start menu.
+Il setup installa il programma nella cartella dei programmi dell'utente (non servono diritti di amministratore) e crea l'icona "Display for ICOM" sul desktop e nel menu Start.
 
-## Donate
+## Contributo
 
-Display for ICOM is free and was born from a passion for radio. If you like it and use it regularly, you can send a voluntary contribution with PayPal: **https://paypal.me/IZ0JNY** (the same window opens when the program starts and from MENU → Donate).
+Display for ICOM è gratuito e nasce dalla passione per la radio. Se ti piace e lo usi regolarmente, puoi mandare un contributo volontario con PayPal: **https://paypal.me/IZ0JNY**. La stessa finestra si apre all'avvio del programma e da MENU → Dona.
 
-## Disclaimer
+## Avvertenze
 
-The software is provided "as is", without warranty of any kind. You use it entirely at your own risk: the authors are not responsible for any damage, malfunction, changes to the settings or tampering of your radio, your computer or any other equipment. Use your radio with care and common sense.
+Il programma è fornito "così com'è", senza alcuna garanzia. Lo usi interamente a tuo rischio e pericolo: gli autori non sono responsabili di danni, malfunzionamenti, modifiche alle impostazioni o manomissioni della radio, del computer o di altri apparati. Usa la radio con precauzione e cervello.
 
-Open Source Software (GPL-3.0). Icom network protocol based on wfview (GPL-3.0). ICOM, IC-705, IC-905, IC-9700 and RS-BA1 are trademarks of Icom Inc.; this program is not made or endorsed by Icom.
+Software open source (GPL-3.0). Protocollo di rete Icom basato su wfview (GPL-3.0). ICOM, IC-705, IC-905, IC-9700 e RS-BA1 sono marchi di Icom Inc.; questo programma non è realizzato né approvato da Icom.
