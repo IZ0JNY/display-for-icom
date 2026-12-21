@@ -1,5 +1,6 @@
-0.9.11
-Setup-Display-for-IC-705-905-9700-0.9.11.exe
+0.9.12
+Setup-Display-for-IC-705-905-9700-0.9.12.exe
+Il programma ora è installato come file separati (non più un unico exe compresso): meno segnalazioni sbagliate degli antivirus. C'è anche la versione portatile in ZIP.
 Nuovo: MISURA RUMORE (FUNCTION): integrale della potenza nella banda audio, riferimento e sorgente (Sole, Luna, terra...), Y in dB e registro.
 Aggiornamento: il setup si scarica dal browser; il setup non usa più comandi che gli antivirus segnalano.
 Potenza in % della potenza massima, a passi dell'1% fino al 10%.
