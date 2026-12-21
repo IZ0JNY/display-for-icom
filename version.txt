@@ -1,4 +1,9 @@
-0.9.3
-Setup-Display-for-IC-705-905-9700-0.9.3.exe
-Procedura guidata alla prima apertura: scegli la radio (IC-705, IC-905 o IC-9700) e il collegamento (USB, Wi-Fi o LAN).
-Aggiornamento più sicuro: il setup chiude il programma e aspetta che sia chiuso prima di copiare i file.
+0.9.4
+Setup-Display-for-IC-705-905-9700-0.9.4.exe
+AGC OFF: il tasto AGC fa FAST, MID, SLOW, OFF.
+Potenza a passi di 0,5 W fino a 5 W.
+SPLIT come sulla radio (riquadro arancione) e frequenza di TX che non si sovrappone più ad AGC.
+Le voci accese (ATT, NB, NR...) non coprono più il nome della radio.
+Spettro e waterfall restano visibili con le finestre FUNCTION, MODE ecc. aperte.
+FUNCTION: tolta l'indicazione dei watt, aggiunto COMP.
+Procedura guidata alla prima apertura; il setup chiude il programma prima di aggiornarlo.
