@@ -11,7 +11,7 @@ The setup installs in your user programs folder (no administrator rights needed)
 
 ## Donate
 
-Display for ICOM is free software, but its development has a cost. If you like it, you can contribute with PayPal to **iz0jnyradio@paypal.com** ([donate](https://www.paypal.com/donate/?business=iz0jnyradio%40paypal.com&currency_code=EUR)).
+Display for ICOM is free software, but its development has a cost. If you like it, you can send a contribution with PayPal (Send money, "Friends and family") to **iz0jnyradio@paypal.com**.
 
 ## Disclaimer
 
