@@ -1,0 +1,7 @@
+0.9.1
+Setup-Display-for-IC-705-905-9700-0.9.1.exe
+Avviso automatico delle nuove versioni con installazione da un clic.
+Nuovo nome: Display for IC-705/905/9700.
+Finestra FILTER (clic destro su FIL), shift e larghezza col mouse.
+Decodifica CW: aggancio fine sul tono dopo il clic.
+Programma tutto in italiano, tasto CONNETTI del cluster.
