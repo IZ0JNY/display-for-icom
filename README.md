@@ -4,10 +4,14 @@ Pannello sul PC (Windows 10/11) per ICOM IC-705, IC-905 e IC-9700, di Ivan IZ0JN
 
 Versione di prova 0.9. Per ora il programma è solo in italiano.
 
+![Display for ICOM](img/display-for-icom.png)
+
 - **Scarica il setup:** [Setup-Display-for-ICOM-0.9.exe](https://github.com/IZ0JNY/display-for-icom/raw/main/Setup-Display-for-ICOM-0.9.exe)
 - **Manuale:** [Manuale-Display-for-ICOM.pdf](https://github.com/IZ0JNY/display-for-icom/raw/main/Manuale-Display-for-ICOM.pdf)
 
 Il setup installa il programma nella cartella dei programmi dell'utente (non servono diritti di amministratore) e crea l'icona "Display for ICOM" sul desktop e nel menu Start.
+
+![Finestra FILTER](img/filtro.png)
 
 ## Contributo
 
