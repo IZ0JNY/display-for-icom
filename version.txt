@@ -1,6 +1,8 @@
-0.9.7
-Setup-Display-for-IC-705-905-9700-0.9.7.exe
-Transverter (XVTR): dal programma la potenza arriva al massimo a 5 W; se all'accensione dell'XVTR è più alta, viene abbassata a 5 W. Sotto RF POWER compare MAX 5 W (XVTR). Per avere di più va alzata dalla radio.
+0.9.8
+Setup-Display-for-IC-705-905-9700-0.9.8.exe
+Potenza in % della potenza massima, come sulle radio Icom.
+Dal programma la potenza si regola al massimo fino al 5%, in qualsiasi modo e con tutte le radio. Potenze superiori al 5% vanno impostate dalla radio; si può sempre abbassare.
+Con il transverter (XVTR) acceso, se la potenza è sopra il 5% viene riportata al 5%.
 Premendo OK nel MENU (per esempio dopo CONNETTI del cluster) la radio non si scollega più, se non hai cambiato il collegamento.
 AGC OFF: il tasto AGC fa FAST, MID, SLOW, OFF.
 Potenza a passi di 0,5 W fino a 5 W.
