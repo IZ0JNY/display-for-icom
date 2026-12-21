@@ -1,3 +1,4 @@
-0.9.2
-Setup-Display-for-IC-705-905-9700-0.9.2.exe
+0.9.3
+Setup-Display-for-IC-705-905-9700-0.9.3.exe
 Procedura guidata alla prima apertura: scegli la radio (IC-705, IC-905 o IC-9700) e il collegamento (USB, Wi-Fi o LAN).
+Aggiornamento più sicuro: il setup chiude il programma e aspetta che sia chiuso prima di copiare i file.
