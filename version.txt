@@ -1,12 +1,3 @@
-0.9.13
-Setup-Display-for-IC-705-905-9700-0.9.13.exe
-Misura di rumore: ingrandendo la finestra si ingrandiscono i grafici; c'è di nuovo il tasto 30 s.
-Il programma ora è installato come file separati (non più un unico exe compresso): meno segnalazioni sbagliate degli antivirus. C'è anche la versione portatile in ZIP.
-Nuovo: MISURA RUMORE (FUNCTION): integrale della potenza nella banda audio, riferimento e sorgente (Sole, Luna, terra...), Y in dB e registro.
-Aggiornamento: il setup si scarica dal browser; il setup non usa più comandi che gli antivirus segnalano.
-Potenza in % della potenza massima, a passi dell'1% fino al 10%.
-Dal programma si può alzare la potenza quanto si vuole: oltre il 10% (5% con il transverter acceso) compare ATTENZIONE con la domanda Vuoi continuare?
-Con il transverter (XVTR) acceso, se la potenza è sopra il 5% viene riportata al 5%.
-Transverter: ricliccando il tasto XVTR acceso (10G, 24G...) il transverter si spegne.
-Tasti banda: tornano all'ultima frequenza usata su quella banda.
-Procedura guidata alla prima apertura, AGC OFF, SPLIT come sulla radio, COMP in FUNCTION.
+0.9.14
+Setup-Display-for-IC-705-905-9700-0.9.14.exe
+Misura di rumore più precisa (Y corretta col filtro spurie, sigma realistico); tasto MISURA RUMORE in fondo a FUNCTION; finestra rumore con campi scuri; manuale nuovo passo passo.
