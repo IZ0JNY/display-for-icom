@@ -1,3 +1,3 @@
-0.9.14
-Setup-Display-for-IC-705-905-9700-0.9.14.exe
-Misura di rumore più precisa (Y corretta col filtro spurie, sigma realistico); tasto MISURA RUMORE in fondo a FUNCTION; finestra rumore con campi scuri; manuale nuovo passo passo.
+0.9.15
+Setup-Display-for-IC-705-905-9700-0.9.15.exe
+I tasti banda tornano sempre all'ultima frequenza e modo usati in quella banda (anche dopo il riavvio e dal transverter); tre manopole a sinistra: AF GAIN, VOLUME PC (volume solo sul PC, radio anche muta) e RF POWER.
