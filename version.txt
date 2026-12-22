@@ -1,3 +1,3 @@
-0.9.16
-Setup-Display-for-IC-705-905-9700-0.9.16.exe
-IC-905 in rete (LAN): spettro e waterfall corretti e veloci su tutte le bande, anche al cambio banda; messaggi chiari se la radio rifiuta il collegamento (Network Control OFF, porta) o se l'indirizzo IP è scritto incompleto.
+0.9.17
+Setup-Display-for-IC-705-905-9700-0.9.17.exe
+Transverter con LO e IF liberi: la IF si calcola dal LO (es. 10 GHz con LO 10223 = IF 145, LO 9934 = IF 434, LO 9918 = IF 450); se la radio rifiuta di trasmettere su quella frequenza il programma lo segnala.
