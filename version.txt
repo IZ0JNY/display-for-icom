@@ -1,6 +1,7 @@
-0.9.22
-Setup-Display-for-IC-705-905-9700-0.9.22.exe
-Novità 0.9.22:
+0.9.23
+Setup-Display-for-IC-705-905-9700-0.9.23.exe
+Novità 0.9.23:
+- XVTR automatico con WSJT-X: ora legge davvero gli offset dei transverter dal file di WSJT-X (la 0.9.22 non li trovava).
 - XVTR automatico con WSJT-X: funziona anche con WSJT-X collegato direttamente alla radio (USB), non serve il CAT del Display. Riconosce gli offset scritti da WSJT-X col segno meno (es. 3cm = -10224).
 - Sotto lo spettro le frequenze vere anche in CENTER (con XVTR quelle del transverter) e anche agli angoli; cambiano subito quando ti sposti.
 - Il waterfall non si svuota più spostando la frequenza: le righe vecchie restano dove sono, come sulla radio.
