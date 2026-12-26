@@ -1,6 +1,10 @@
-0.9.21
-Setup-Display-for-IC-705-905-9700-0.9.21.exe
-Novità 0.9.21:
-- XVTR automatico con WSJT-X: il Display legge la banda scelta nella finestra di WSJT-X (es. 1.25cm, 3cm, 2m) e accende subito il transverter giusto, anche se più transverter usano la stessa IF 144. Sui 2 m e sulle bande senza offset XVTR si spegne.
-- Se la banda di WSJT-X non si riesce a leggere, XVTR non viene acceso né cambiato.
-- La radio non viene mai spostata; il LO usato è quello di WSJT-X; se premi XVTR a mano vale la tua scelta finché non cambi banda in WSJT-X.
+0.9.22
+Setup-Display-for-IC-705-905-9700-0.9.22.exe
+Novità 0.9.22:
+- XVTR automatico con WSJT-X: funziona anche con WSJT-X collegato direttamente alla radio (USB), non serve il CAT del Display. Riconosce gli offset scritti da WSJT-X col segno meno (es. 3cm = -10224).
+- Sotto lo spettro le frequenze vere anche in CENTER (con XVTR quelle del transverter) e anche agli angoli; cambiano subito quando ti sposti.
+- Il waterfall non si svuota più spostando la frequenza: le righe vecchie restano dove sono, come sulla radio.
+- Zoom col mouse in FIX: resta FIX, ingrandisce sul PC (x2, x4, x8) senza passare a CENTER.
+- Striscia del filtro: passandoci sopra si schiarisce e il cursore mostra le frecce; un clic sopra non sposta più la frequenza; trascinando compaiono le freccette e la frequenza. Nello zoom compaiono frecce che si aprono o si chiudono con lo span.
+- SSB: striscia del filtro centrata su 1,5 kHz come la radio (3,6 kHz = da -0,3 a +3,3).
+- CAT: gamme dichiarate fino a 11 GHz (144/430/1200 del 9700) e risposta alla chiusura di Hamlib.
