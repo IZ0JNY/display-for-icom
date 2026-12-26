@@ -1,5 +1,5 @@
-0.9.18
-Setup-Display-for-IC-705-905-9700-0.9.18.exe
-Striscia del filtro sullo scope (segue FIL, larghezza, PBT e RIT): trascinandola cambi frequenza. Tasto sinistro tenuto e mosso: a destra zoom avanti, a sinistra indietro. In CENTER il waterfall scorre col clic, così si vede lo spostamento.
-I menu della radio non vengono più chiusi dal programma. In TX la barra Po parte subito.
-WSJT-X: split vero sul server CAT (127.0.0.1:4533), il Doppler segue clic e manopola; clic destro breve = frequenza TX con SPLIT acceso. Procedura guidata e MENU possono collegare WSJT-X da soli.
+0.9.19
+Setup-Display-for-IC-705-905-9700-0.9.19.exe
+Il waterfall non cambia più colore di colpo dopo qualche secondo (il REF della radio non entra più nei colori).
+Con WSJT-X collegato, accendere XVTR non sposta più la radio a inizio banda: il Doppler non salta.
+Dalla 0.9.18: striscia del filtro trascinabile, zoom col tasto sinistro, waterfall che scorre col clic in CENTER, barra Po veloce, menu della radio non chiusi, split vero per WSJT-X.
