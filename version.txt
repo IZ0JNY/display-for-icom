@@ -1,11 +1,12 @@
-0.9.23
-Setup-Display-for-IC-705-905-9700-0.9.23.exe
-Novità 0.9.23:
-- XVTR automatico con WSJT-X: ora legge davvero gli offset dei transverter dal file di WSJT-X (la 0.9.22 non li trovava).
-- XVTR automatico con WSJT-X: funziona anche con WSJT-X collegato direttamente alla radio (USB), non serve il CAT del Display. Riconosce gli offset scritti da WSJT-X col segno meno (es. 3cm = -10224).
-- Sotto lo spettro le frequenze vere anche in CENTER (con XVTR quelle del transverter) e anche agli angoli; cambiano subito quando ti sposti.
-- Il waterfall non si svuota più spostando la frequenza: le righe vecchie restano dove sono, come sulla radio.
-- Zoom col mouse in FIX: resta FIX, ingrandisce sul PC (x2, x4, x8) senza passare a CENTER.
-- Striscia del filtro: passandoci sopra si schiarisce e il cursore mostra le frecce; un clic sopra non sposta più la frequenza; trascinando compaiono le freccette e la frequenza. Nello zoom compaiono frecce che si aprono o si chiudono con lo span.
-- SSB: striscia del filtro centrata su 1,5 kHz come la radio (3,6 kHz = da -0,3 a +3,3).
-- CAT: gamme dichiarate fino a 11 GHz (144/430/1200 del 9700) e risposta alla chiusura di Hamlib.
+0.9.25
+Setup-Display-for-IC-705-905-9700-0.9.25.exe
+Novità 0.9.25:
+- La versione si legge nella barra del titolo. In basso nel MENU ci sono versione, data di uscita e il tasto CONTROLLA AGGIORNAMENTI.
+- Microfono del PC: comando giusto per IC-9700 e IC-905, e a fine trasmissione la radio torna all'ingresso audio di prima. Se lo usavi con le versioni vecchie controlla nella radio: IC-705 DATA OFF MOD, IC-9700 ACC SEND 430 MHz, IC-905 livello AF USB.
+- WSJT-X col Doppler: la frequenza cambiata con rotella, tastiera, spot o tasto banda non torna più indietro.
+- XVTR: chiuso WSJT-X torna a valere il LO del Display. COLLEGA WSJT-X accende anche il server CAT.
+- TUNE: chiudendo il programma durante il TUNE la radio torna al modo e alla potenza di prima; dal CW il pannello CW resta aperto.
+- Radio scollegata: TRANSMIT non si accende più e il motivo si legge per intero sullo spettro, anche se l'indirizzo CI-V è diverso.
+- CAT a radio spenta: errore invece dell'ultima frequenza.
+- Spot: un clic in una finestra aperta non sposta più la radio sullo spot sotto; quelli vecchi del cluster non sembrano più appena arrivati.
+- Corretti anche: Annulla nel passaggio USB/LAN, prosegni CW nei testi lunghi, misura di rumore dopo una caduta di rete, versione nella finestra dei contributi.
