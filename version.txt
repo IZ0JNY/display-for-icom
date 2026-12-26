@@ -1,3 +1,5 @@
-0.9.17
-Setup-Display-for-IC-705-905-9700-0.9.17.exe
-Transverter con LO e IF liberi: la IF si calcola dal LO (es. 10 GHz con LO 10223 = IF 145, LO 9934 = IF 434, LO 9918 = IF 450); se la radio rifiuta di trasmettere su quella frequenza il programma lo segnala.
+0.9.18
+Setup-Display-for-IC-705-905-9700-0.9.18.exe
+Striscia del filtro sullo scope (segue FIL, larghezza, PBT e RIT): trascinandola cambi frequenza. Tasto sinistro tenuto e mosso: a destra zoom avanti, a sinistra indietro. In CENTER il waterfall scorre col clic, così si vede lo spostamento.
+I menu della radio non vengono più chiusi dal programma. In TX la barra Po parte subito.
+WSJT-X: split vero sul server CAT (127.0.0.1:4533), il Doppler segue clic e manopola; clic destro breve = frequenza TX con SPLIT acceso. Procedura guidata e MENU possono collegare WSJT-X da soli.
