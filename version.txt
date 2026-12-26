@@ -1,5 +1,6 @@
-0.9.19
-Setup-Display-for-IC-705-905-9700-0.9.19.exe
-Il waterfall non cambia più colore di colpo dopo qualche secondo (il REF della radio non entra più nei colori).
-Con WSJT-X collegato, accendere XVTR non sposta più la radio a inizio banda: il Doppler non salta.
-Dalla 0.9.18: striscia del filtro trascinabile, zoom col tasto sinistro, waterfall che scorre col clic in CENTER, barra Po veloce, menu della radio non chiusi, split vero per WSJT-X.
+0.9.20
+Setup-Display-for-IC-705-905-9700-0.9.20.exe
+Novità 0.9.20:
+- XVTR automatico con WSJT-X: il Display legge gli offset dei transverter impostati in WSJT-X e accende da solo la banda XVTR giusta (es. 24G a 24.048,176). Tornando su una banda senza offset XVTR si spegne. La radio non viene mai spostata.
+- Vale solo con WSJT-X aperto e collegato al CAT del Display. Il LO usato è quello di WSJT-X; i LO del Display restano come sono.
+- Se premi XVTR a mano vale la tua scelta finché non cambi banda in WSJT-X.
