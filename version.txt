@@ -1,6 +1,6 @@
-0.9.20
-Setup-Display-for-IC-705-905-9700-0.9.20.exe
-Novità 0.9.20:
-- XVTR automatico con WSJT-X: il Display legge gli offset dei transverter impostati in WSJT-X e accende da solo la banda XVTR giusta (es. 24G a 24.048,176). Tornando su una banda senza offset XVTR si spegne. La radio non viene mai spostata.
-- Vale solo con WSJT-X aperto e collegato al CAT del Display. Il LO usato è quello di WSJT-X; i LO del Display restano come sono.
-- Se premi XVTR a mano vale la tua scelta finché non cambi banda in WSJT-X.
+0.9.21
+Setup-Display-for-IC-705-905-9700-0.9.21.exe
+Novità 0.9.21:
+- XVTR automatico con WSJT-X: il Display legge la banda scelta nella finestra di WSJT-X (es. 1.25cm, 3cm, 2m) e accende subito il transverter giusto, anche se più transverter usano la stessa IF 144. Sui 2 m e sulle bande senza offset XVTR si spegne.
+- Se la banda di WSJT-X non si riesce a leggere, XVTR non viene acceso né cambiato.
+- La radio non viene mai spostata; il LO usato è quello di WSJT-X; se premi XVTR a mano vale la tua scelta finché non cambi banda in WSJT-X.
