@@ -1,12 +1,7 @@
-0.9.25
-Setup-Display-for-IC-705-905-9700-0.9.25.exe
-Novità 0.9.25:
-- La versione si legge nella barra del titolo. In basso nel MENU ci sono versione, data di uscita e il tasto CONTROLLA AGGIORNAMENTI.
-- Microfono del PC: comando giusto per IC-9700 e IC-905, e a fine trasmissione la radio torna all'ingresso audio di prima. Se lo usavi con le versioni vecchie controlla nella radio: IC-705 DATA OFF MOD, IC-9700 ACC SEND 430 MHz, IC-905 livello AF USB.
-- WSJT-X col Doppler: la frequenza cambiata con rotella, tastiera, spot o tasto banda non torna più indietro.
-- XVTR: chiuso WSJT-X torna a valere il LO del Display. COLLEGA WSJT-X accende anche il server CAT.
-- TUNE: chiudendo il programma durante il TUNE la radio torna al modo e alla potenza di prima; dal CW il pannello CW resta aperto.
-- Radio scollegata: TRANSMIT non si accende più e il motivo si legge per intero sullo spettro, anche se l'indirizzo CI-V è diverso.
-- CAT a radio spenta: errore invece dell'ultima frequenza.
-- Spot: un clic in una finestra aperta non sposta più la radio sullo spot sotto; quelli vecchi del cluster non sembrano più appena arrivati.
-- Corretti anche: Annulla nel passaggio USB/LAN, prosegni CW nei testi lunghi, misura di rumore dopo una caduta di rete, versione nella finestra dei contributi.
+0.9.26
+Setup-Display-for-IC-705-905-9700-0.9.26.exe
+Novità 0.9.26:
+- Segnalare un problema è facile: MENU, tasto SEGNALA UN PROBLEMA / INVIA IL LOG. Scrivi nominativo, radio e problema, premi E-mail o GitHub: il messaggio si apre già scritto e il log è già copiato. Clicca nel testo, premi Ctrl+V e invia.
+- Le segnalazioni incomplete non vengono prese in considerazione. Non si fornisce assistenza agli utenti finali: solo segnalazioni, per e-mail o su GitHub.
+- Il log adesso contiene anche i dati dell'audio: codec, pacchetti persi, livelli, schede audio. Non contiene mai le password.
+- Alla prima configurazione il programma chiede il nominativo.
