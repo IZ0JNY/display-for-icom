@@ -1,5 +1,5 @@
-0.9.27
-Setup-Display-for-IC-705-905-9700-0.9.27.exe
-Novità 0.9.27:
-- Misura di rumore: corretto l'avviso di audio saturato. Con l'audio di rete l'AF GAIN non serve: si abbassa l'RF GAIN sulla radio (IC-705 e IC-905: premi MULTI e tocca RF GAIN; IC-9700: manopola RF/SQL), con l'AGC su OFF, e poi si rifà il riferimento.
-- Se l'audio è saturo la misura è falsata: Y risulta più basso del vero.
+0.9.28
+Setup-Display-for-IC-705-905-9700-0.9.28.exe
+Novità 0.9.28:
+- Misura di rumore: corretta l'indicazione per l'RF GAIN. Su IC-705 e IC-905 si preme AF/RF/SQL (la manopola del volume) e si tocca RF GAIN; su IC-9700 si usa la manopola RF/SQL.
+- Nella finestra c'è il livello consigliato: sul cielo freddo abbassa l'RF GAIN fino a circa -30 dB, oppure -35 dB se Y supera 15 dB (Sole con parabole grandi). Grazie ad Antonello IT9EQO.
