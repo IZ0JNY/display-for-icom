@@ -1,7 +1,5 @@
-0.9.26
-Setup-Display-for-IC-705-905-9700-0.9.26.exe
-Novità 0.9.26:
-- Segnalare un problema è facile: MENU, tasto SEGNALA UN PROBLEMA / INVIA IL LOG. Scrivi nominativo, radio e problema, premi E-mail o GitHub: il messaggio si apre già scritto e il log è già copiato. Clicca nel testo, premi Ctrl+V e invia.
-- Le segnalazioni incomplete non vengono prese in considerazione. Non si fornisce assistenza agli utenti finali: solo segnalazioni, per e-mail o su GitHub.
-- Il log adesso contiene anche i dati dell'audio: codec, pacchetti persi, livelli, schede audio. Non contiene mai le password.
-- Alla prima configurazione il programma chiede il nominativo.
+0.9.27
+Setup-Display-for-IC-705-905-9700-0.9.27.exe
+Novità 0.9.27:
+- Misura di rumore: corretto l'avviso di audio saturato. Con l'audio di rete l'AF GAIN non serve: si abbassa l'RF GAIN sulla radio (IC-705 e IC-905: premi MULTI e tocca RF GAIN; IC-9700: manopola RF/SQL), con l'AGC su OFF, e poi si rifà il riferimento.
+- Se l'audio è saturo la misura è falsata: Y risulta più basso del vero.
